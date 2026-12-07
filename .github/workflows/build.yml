@@ -4,8 +4,6 @@ on:
   push:
     branches: ["build-ipa"]
   workflow_dispatch:
-  schedule:
-    - cron: '17 */6 * * *'
 
 concurrency:
   group: voidlink-integration-ipa
